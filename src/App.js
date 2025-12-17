@@ -172,7 +172,12 @@ function App() {
             <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-cyan-500 via-blue-500 to-indigo-600 animate-pulse" />
             <div className="absolute inset-1 rounded-2xl bg-slate-900 flex items-center justify-center overflow-hidden">
               <div className="text-5xl font-bold bg-gradient-to-br from-cyan-400 to-blue-500 bg-clip-text text-transparent transition-transform duration-300 hover:scale-110 cursor-pointer">
-                <img src="/assets/rohan.png" alt="Rohan K" className="w-44 h-44 rounded-2xl object-cover" />
+                <img
+                    src={process.env.PUBLIC_URL + "/assets/rohan.png"}
+                    alt="Rohan K"
+                    className="w-44 h-44 rounded-2xl object-cover"
+                  />
+
               </div>
             </div>
             <div className="absolute -top-2 -right-2 w-6 h-6 bg-emerald-500 rounded-full border-4 border-slate-900 animate-pulse" />
